@@ -6,10 +6,12 @@ function App() {
 
   const router = createBrowserRouter(
     createRoutesFromElements(
-      <Route path="/" element={<Dashboard />}>
-      </Route>
-    )
-  )
+      <Route path="/" element={<Dashboard />} />
+    ),
+    {
+      basename:"/CLASSPROJECT1"
+    }
+  );
   return (
     <>
     <RouterProvider router={router} />
